@@ -4,6 +4,16 @@ Keeps the Windows 11 File Explorer icons (context menu, command bar, search filt
 
 It's a drop-in replacement for [AccentColorizer-E11](https://github.com/krlvm/AccentColorizer-E11). It was written because E11 left icons in mixed colors when the accent changed often, for example when the accent follows the wallpaper.
 
+![Icons switching from a broken half-teal, half-pink state to the accent, then following every accent change](docs/demo.gif)
+
+| Before: AccentColorizer-E11 | After: AccentColorizerFix |
+|---|---|
+| ![Before: half the icons teal, half pink, none in the accent](docs/before.png) | ![After: every icon in the accent color](docs/after.png) |
+
+The "before" icons are the real files E11 left behind after it crashed partway through. The "after" icons are the same files rebuilt by AccentColorizerFix.
+
+**[Download the latest release](https://github.com/adityakhadsecode/AccentColorizerFix/releases/latest)**
+
 ## The problem it fixes
 
 AccentColorizer-E11 recolors the SVG glyphs under
