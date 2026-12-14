@@ -1,0 +1,10 @@
+# Build output
+*.exe
+*.pdb
+bin/
+obj/
+
+# Per-machine runtime data (icon templates are Windows system files - never commit them)
+templates/
+log.txt
+disabled-startup/
